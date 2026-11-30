@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Saltwind Reaches — a pirate game</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="frame">
+  <canvas id="sea" width="1280" height="800"></canvas>
+
+  <div id="brand">
+    <div id="game-title">SALTWIND REACHES</div>
+    <div id="game-sub">a pirate game of wind, cargo &amp; cannon</div>
+  </div>
+
+  <div id="ship-status" class="panel">
+    <div class="panel-title">THE SALTWIND — YOUR BRIG</div>
+    <div class="row"><span>Gold</span><b id="gold">240</b></div>
+    <div class="row"><span>Plunder taken</span><b id="plunder">0</b></div>
+    <div class="row"><span>Hull</span><span class="bar"><i id="hull-bar"></i></span><b id="hull">100</b></div>
+    <div class="row"><span>Sails</span><b id="sails">full</b></div>
+    <div class="row"><span>Speed</span><b id="speed">0.0 kn</b></div>
+  </div>
+
+  <div id="wind-box" class="panel">
+    <div class="panel-title">WIND</div>
+    <canvas id="wind-rose" width="92" height="92"></canvas>
+    <div id="wind-text">—</div>
+  </div>
+
+  <div id="crew-cargo" class="panel">
+    <div class="panel-title">CREW &amp; CARGO</div>
+    <div class="row"><span>Crew</span><b id="crew">14 hands</b></div>
+    <div class="row small"><span>more crew: faster sails &amp; guns</span></div>
+    <div id="cargo-list"></div>
+    <div class="row total"><span>Hold</span><b id="hold">0 / 40 t</b></div>
+    <div class="row small"><span>heavy cargo slows the ship</span></div>
+  </div>
+
+  <div id="captains-log" class="panel"></div>
+
+  <div id="message"></div>
+
+  <div id="port-panel" class="panel hidden">
+    <div class="panel-title" id="port-name">PORT</div>
+    <div id="port-goods"></div>
+    <div class="row"><span>Hire a hand (12 g)</span><button id="hire">HIRE</button></div>
+    <div class="row"><span>Repair hull (2 g / point)</span><button id="repair">REPAIR</button></div>
+    <div class="row small"><span>Press E or sail away to leave port</span></div>
+  </div>
+
+  <div id="help-bar">
+    <span><b>A / D</b> rudder</span>
+    <span><b>W / S</b> raise / lower sails</span>
+    <span><b>Mouse</b> aim — the dashed arc is your shot</span>
+    <span><b>Click</b> fire broadside</span>
+    <span><b>E</b> trade at a port</span>
+    <span><b>Space</b> pause</span>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
